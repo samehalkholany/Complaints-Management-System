@@ -1,0 +1,71 @@
+﻿@model IEnumerable<WebApplication19.Models.ClsComplaint>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.DateComplaint)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TitleComplaint)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DetlisComplaint)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TypeComplaint)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.StiteComplaint)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ImageUrl)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ClsStudent)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.DateComplaint)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TitleComplaint)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DetlisComplaint)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TypeComplaint)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.StiteComplaint)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ImageUrl)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ClsStudent.Name)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
