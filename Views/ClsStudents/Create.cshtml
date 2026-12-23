@@ -4,13 +4,13 @@
     ViewData["Title"] = "Create";
 }
 
-<h1> @(Model.Id > 0 ? "تعديل بيانات ال" : "اظافة") طالب</h1>
+<h1> @(Model?.Id > 0 ? "تعديل بيانات ال" : "اضافة")طالب</h1>
 
 <h4>ClsStudent</h4>
 <hr />
 <div class="row">
     <div class="col-md-4">
-        <form asp-action="@(Model.Id > 0 ? "تعديل بيانات الطالب" : "اظافة")">
+        <form asp-action="@(Model?.Id > 0 ? "Edit" : "Create")">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
             <div class="form-group">
                 <label asp-for="Email" class="control-label"></label>

@@ -7,7 +7,6 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using WebApplication19.Models;
 using System.IO;
-using System.Threading.Tasks;
 
 namespace WebApplication19.Controllers
 {
@@ -56,8 +55,6 @@ namespace WebApplication19.Controllers
         }
 
         // POST: ClsStudents/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Email,Password,ClsDeparmentId,ClsLevelId,Id,Name")] ClsStudent clsStudent)
@@ -74,63 +71,58 @@ namespace WebApplication19.Controllers
         }
 
         // GET: ClsStudents/Edit/5
-         public async Task<IActionResult> Edit(int? id)
-         {
-             if (id == null)
-             {
-                 return NotFound();
-             }
+        public async Task<IActionResult> Edit(int? id)
+        {
+            if (id == null)
+            {
+                return NotFound();
+            }
 
-             var clsStudent = await _context.clsStudents.FindAsync(id);
-             if (clsStudent == null)
-             {
+            var clsStudent = await _context.clsStudents.FindAsync(id);
+            if (clsStudent == null)
+            {
+                return NotFound();
+            }
+            ViewData["ClsDeparmentId"] = new SelectList(_context.clsDeparments, "Id", "Name", clsStudent.ClsDeparmentId);
+            ViewData["ClsLevelId"] = new SelectList(_context.clsLevels, "Id", "Name", clsStudent.ClsLevelId);
+            return View("Create", clsStudent);
+        }
 
+        // POST: ClsStudents/Edit/5
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, [Bind("Email,Password,ClsDeparmentId,ClsLevelId,Id,Name")] ClsStudent clsStudent)
+        {
+            if (id != clsStudent.Id)
+            {
+                return NotFound();
+            }
 
-                 return NotFound();
-             }
-             ViewData["ClsDeparmentId"] = new SelectList(_context.clsDeparments, "Id", "Name", clsStudent.ClsDeparmentId);
-             ViewData["ClsLevelId"] = new SelectList(_context.clsLevels, "Id", "Nmae", clsStudent.ClsLevelId);
-             return View("Create",clsStudent);
-         }
+            if (ModelState.IsValid)
+            {
+                try
+                {
+                    _context.Update(clsStudent);
+                    await _context.SaveChangesAsync();
+                }
+                catch (DbUpdateConcurrencyException)
+                {
+                    if (!ClsStudentExists(clsStudent.Id))
+                    {
+                        return NotFound();
+                    }
+                    else
+                    {
+                        throw;
+                    }
+                }
+                return RedirectToAction(nameof(Index));
+            }
+            ViewData["ClsDeparmentId"] = new SelectList(_context.clsDeparments, "Id", "Name", clsStudent.ClsDeparmentId);
+            ViewData["ClsLevelId"] = new SelectList(_context.clsLevels, "Id", "Name", clsStudent.ClsLevelId);
+            return View("Create", clsStudent);
+        }
 
-         // POST: ClsStudents/Edit/5
-         // To protect from overposting attacks, enable the specific properties you want to bind to.
-         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
-         [HttpPost]
-         [ValidateAntiForgeryToken]
-         public async Task<IActionResult> Edit(int id, [Bind("Email,Password,ClsDeparmentId,ClsLevelId,Id,Name")] ClsStudent clsStudent)
-         {
-             if (id != clsStudent.Id)
-             {
-                 return NotFound();
-             }
-
-             if (ModelState.IsValid)
-             {
-                 try
-                 {
-                     _context.Update(clsStudent);
-                     await _context.SaveChangesAsync();
-                 }
-                 catch (DbUpdateConcurrencyException)
-                 {
-                     if (!ClsStudentExists(clsStudent.Id))
-                     {
-                         return NotFound();
-                     }
-                     else
-                     {
-                         throw;
-                     }
-                 }
-                _context.SaveChanges();
-                 return RedirectToAction(nameof(Index));
-             }
-             ViewData["ClsDeparmentId"] = new SelectList(_context.clsDeparments, "Id", "Id", clsStudent.ClsDeparmentId);
-             ViewData["ClsLevelId"] = new SelectList(_context.clsLevels, "Id", "Id", clsStudent.ClsLevelId);
-             return View(clsStudent);
-         }
-       
         // GET: ClsStudents/Delete/5
         public async Task<IActionResult> Delete(int? id)
         {
@@ -150,10 +142,9 @@ namespace WebApplication19.Controllers
 
             return View(clsStudent);
         }
-        
 
-            // POST: ClsStudents/Delete/5
-            [HttpPost, ActionName("Delete")]
+        // POST: ClsStudents/Delete/5
+        [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
@@ -167,10 +158,5 @@ namespace WebApplication19.Controllers
         {
             return _context.clsStudents.Any(e => e.Id == id);
         }
-
     }
 }
-  
-
-     
- 

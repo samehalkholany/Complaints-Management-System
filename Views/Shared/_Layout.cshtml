@@ -8,7 +8,7 @@
 </head>
 <body>
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <a class="navbar-brand" href="#">Bookstore</a>
+        <a class="navbar-brand" href="~/ClsColleges">نظام الشكاوى</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -16,35 +16,25 @@
         <div dir="auto" class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav mr-auto">
                 <li class="nav-item active">
-                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                    <a class="nav-link" href="~/ClsColleges">الرئيسية <span class="sr-only">(current)</span></a>
                 </li>
-
-                  <li class="nav-item">
+                <li class="nav-item">
                     <a class="nav-link" href="~/ClsColleges">الكليات</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="~/ClsDeparment">الاقسام</a>
+                    <a class="nav-link" href="~/ClsDeparments">الاقسام</a>
                 </li>
-                       <li class="nav-item">
+                <li class="nav-item">
                     <a class="nav-link" href="~/ClsLevels">المستويات</a>
                 </li>
-               
                 <li class="nav-item">
                     <a class="nav-link" href="~/ClsStudents">الطلاب</a>
                 </li>
-
-                
-                       <li class="nav-item">
-                    <a class="nav-link" href="~/ClsComplains">الشكاوي</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="~/">الموظفين</a>
-                </li>
-                    <li class="nav-item">
-                    <a class="nav-link" href="~/Moviies">السجلات</a>
+                <li class="nav-item">
+                    <a class="nav-link" href="~/ClsComplaints">الشكاوي</a>
                 </li>
             </ul>
-            <form class="form-inline my-2 my-lg-0" asp-action="Search" asp-controller="Book">
+            <form class="form-inline my-2 my-lg-0" asp-action="Search" asp-controller="ClsComplaints">
                 <input class="form-control mr-sm-2" name="term" type="search" placeholder="Search" aria-label="Search">
                 <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
             </form>

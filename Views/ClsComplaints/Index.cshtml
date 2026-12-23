@@ -4,12 +4,12 @@
     ViewData["Title"] = "Index";
 }
 
-<h1>Index</h1>
+<h1>الشكاوى</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create" class="btn btn-primary">إضافة شكوى جديدة</a>
 </p>
-<table class="table">
+<table class="table table-bordered table-striped">
     <thead>
         <tr>
             <th>
@@ -33,7 +33,7 @@
             <th>
                 @Html.DisplayNameFor(model => model.ClsStudent)
             </th>
-            <th></th>
+            <th>الإجراءات</th>
         </tr>
     </thead>
     <tbody>
@@ -55,7 +55,12 @@
                 @Html.DisplayFor(modelItem => item.StiteComplaint)
             </td>
             <td>
-                @Html.DisplayFor(modelItem => item.ImageUrl)
+                <svg width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="#0d6efd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
             </td>
             <td>
                 @Html.DisplayFor(modelItem => item.ClsStudent.Name)

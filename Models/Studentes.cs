@@ -15,6 +15,6 @@ namespace Bookstore.Models
 
         public string Tagder { get; set; }
 
-        public Author Authoes { get; set; }    
+       // public Author Authoes { get; set; }    
     }
 }

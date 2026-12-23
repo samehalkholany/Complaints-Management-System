@@ -1,17 +1,10 @@
 using WebApplication19.Models;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
-using Microsoft.AspNetCore.HttpsPolicy;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using WebApplication19.Models.ClsControllAbu;
-using WebApplication19.Models.ClsControllAbu.ClsGollege;
 
 namespace WebApplication19
 {
@@ -24,56 +17,29 @@ namespace WebApplication19
 
         public IConfiguration Configuration { get; }
 
-        // This method gets called by the runtime. Use this method to add services to the container.
         public void ConfigureServices(IServiceCollection services)
         {
             services.AddMvc();
 
-
-
             services.AddDbContext<ApplicationDbContext>(options =>
             {
-                options.UseSqlServer(Configuration.GetConnectionString("SqlCon"));
+                options.UseSqlite("Data Source=Complaints.db");
             });
-
-
         }
 
-        // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
-        public void Configure(IApplicationBuilder app, Microsoft.AspNetCore.Hosting.IHostingEnvironment env)
+        public void Configure(IApplicationBuilder app, Microsoft.AspNetCore.Hosting.IHostingEnvironment env, ApplicationDbContext db)
         {
-            if (env.IsDevelopment())
-            {
-                app.UseDeveloperExceptionPage();
-            }
-            else
-            {
-                app.UseExceptionHandler("/Error");
-                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-                app.UseHsts();
-            }
+            db.Database.EnsureCreated();
 
-            app.UseHttpsRedirection();
+            app.UseDeveloperExceptionPage();
             app.UseStaticFiles();
-
             app.UseRouting();
-
             app.UseAuthorization();
-            /*
-            app.UseMvc(routes =>
-            {
-                routes.MapRoute(
-                    name: "Default",
-
-                 template: "{controller=CLsCollege}/{action=index}");
-            });
-            */
             
             app.UseEndpoints(endpoints =>
             {
-                endpoints.MapControllerRoute("default", "{controller=CLsColleges}/{action=index}");
+                endpoints.MapControllerRoute("default", "{controller=ClsColleges}/{action=Index}/{id?}");
             });
-            
         }
     } 
 }

@@ -1,0 +1,148 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFramework = net10.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.EntryPointFilePath = 
+build_property.RootNamespace = WebApplication19
+build_property.RootNamespace = WebApplication19
+build_property.ProjectDir = /workspaces/Complaints-Management-System/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 10.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /workspaces/Complaints-Management-System
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[/workspaces/Complaints-Management-System/Views/ClsColleges/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29sbGVnZXMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsColleges/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29sbGVnZXMvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsColleges/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29sbGVnZXMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsColleges/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29sbGVnZXMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsColleges/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29sbGVnZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsComplaints/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29tcGxhaW50cy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsComplaints/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29tcGxhaW50cy9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsComplaints/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29tcGxhaW50cy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsComplaints/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29tcGxhaW50cy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsComplaints/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzQ29tcGxhaW50cy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsDeparments/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzRGVwYXJtZW50cy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsDeparments/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzRGVwYXJtZW50cy9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsDeparments/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzRGVwYXJtZW50cy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsDeparments/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzRGVwYXJtZW50cy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsDeparments/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzRGVwYXJtZW50cy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsLevels/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzTGV2ZWxzL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsLevels/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzTGV2ZWxzL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsLevels/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzTGV2ZWxzL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsLevels/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzTGV2ZWxzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsLevels/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzTGV2ZWxzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsStudents/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzU3R1ZGVudHMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsStudents/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzU3R1ZGVudHMvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsStudents/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzU3R1ZGVudHMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsStudents/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzU3R1ZGVudHMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/ClsStudents/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2xzU3R1ZGVudHMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/workspaces/Complaints-Management-System/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
