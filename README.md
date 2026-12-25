@@ -13,14 +13,16 @@ A full-stack web application built with **ASP.NET Core MVC** and **Entity Framew
 * **Database & ORM:** Entity Framework Core, SQLite / SQL Server
 * **Frontend:** HTML5, CSS3, Bootstrap, JavaScript
 
-### 1. Complaints Dashboard
-![Complaints Dashboard](%E2%80%8F3.png)
+## 📸 Project Screenshots
 
-### 2. Students Management
-![Students Management](%E2%80%8F4.png)
+### 1. Complaints Dashboard (الشكاوى)
+![Complaints Dashboard](screenshots/3470.png)
 
-### 3. Departments Management
-![Departments Management](%E2%80%8F5.png)
+### 2. Students Management (الطلاب)
+![Students Management](screenshots/3471.png)
 
-### 4. Colleges Administration
-![Colleges Administration](%E2%80%8F6.png)
+### 3. Departments Management (الأقسام)
+![Departments Management](screenshots/3472.png)
+
+### 4. Colleges Administration (الكليات)
+![Colleges Administration](screenshots/3469.png)
