@@ -1,3 +1,4 @@
+
 # University Complaints Management System 🎓📋
 
 A full-stack web application built with **ASP.NET Core MVC** and **Entity Framework Core** to streamline student complaint submissions, tracking, and academic administration across university colleges and departments.
@@ -16,13 +17,14 @@ A full-stack web application built with **ASP.NET Core MVC** and **Entity Framew
 ## 📸 Project Screenshots
 
 ### 1. Complaints Dashboard (الشكاوى)
-![Complaints Dashboard](لقطة%20الشاشة%20(3470).png)
+![Complaints Dashboard](screenshots/2.png)
 
 ### 2. Students Management (الطلاب)
-![Students Management](لقطة%20الشاشة%20(3471).png)
+![Students Management](screenshots/3.png)
 
 ### 3. Departments Management (الأقسام)
-![Departments Management](لقطة%20الشاشة%20(3472).png)
+![Departments Management](screenshots/4.png)
 
 ### 4. Colleges Administration (الكليات)
-![Colleges Administration](لقطة%20الشاشة%20(3469).png)
+![Colleges Administration](screenshots/1.png)
+
