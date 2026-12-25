@@ -13,16 +13,14 @@ A full-stack web application built with **ASP.NET Core MVC** and **Entity Framew
 * **Database & ORM:** Entity Framework Core, SQLite / SQL Server
 * **Frontend:** HTML5, CSS3, Bootstrap, JavaScript
 
-## 📸 Project Screenshots
+### 1. Complaints Dashboard
+![Complaints Dashboard](%E2%80%8F3.png)
 
-### 1. System Interface 1
-![Screenshot 3](screenshots/3.png)
+### 2. Students Management
+![Students Management](%E2%80%8F4.png)
 
-### 2. System Interface 2
-![Screenshot 4](screenshots/4.png)
+### 3. Departments Management
+![Departments Management](%E2%80%8F5.png)
 
-### 3. System Interface 3
-![Screenshot 5](screenshots/5.png)
-
-### 4. System Interface 4
-![Screenshot 6](screenshots/6.png)
+### 4. Colleges Administration
+![Colleges Administration](%E2%80%8F6.png)
