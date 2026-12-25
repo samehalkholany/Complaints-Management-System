@@ -23,4 +23,5 @@ A full-stack web application built with **ASP.NET Core MVC** and **Entity Framew
 
 ### 3. Colleges & Departments Administration
 ![Colleges](screenshots/1.png)
-![Departments](4.png)
+![Departments](screenshots/4.png)
+
