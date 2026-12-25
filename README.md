@@ -16,13 +16,13 @@ A full-stack web application built with **ASP.NET Core MVC** and **Entity Framew
 ## 📸 Project Screenshots
 
 ### 1. Complaints Dashboard (الشكاوى)
-<img src="screenshots/لقطة%20الشاشة%20(3470).png" alt="Complaints Dashboard" width="100%"/>
+![Complaints Dashboard](https://github.com)
 
 ### 2. Students Management (الطلاب)
-<img src="screenshots/لقطة%20الشاشة%20(3471).png" alt="Students Management" width="100%"/>
+![Students Management](https://github.com)
 
 ### 3. Departments Management (الأقسام)
-<img src="screenshots/لقطة%20الشاشة%20(3472).png" alt="Departments Management" width="100%"/>
+![Departments Management](https://github.com)
 
 ### 4. Colleges Administration (الكليات)
-<img src="screenshots/لقطة%20الشاشة%20(3469).png" alt="Colleges Administration" width="100%"/>
+![Colleges Administration](https://github.com)
