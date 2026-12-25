@@ -25,6 +25,22 @@ namespace WebApplication19.Controllers
             return View(await bookstoreDbContext.ToListAsync());
         }
 
+        // GET: ClsComplaints/Search
+        public async Task<IActionResult> Search(string term)
+        {
+            if (string.IsNullOrEmpty(term))
+            {
+                return RedirectToAction(nameof(Index));
+            }
+            var result = await _context.clsComplaints
+                .Include(c => c.ClsStudent)
+                .Where(c => (c.TitleComplaint != null && c.TitleComplaint.Contains(term)) ||
+                            (c.DetlisComplaint != null && c.DetlisComplaint.Contains(term)) ||
+                            (c.TypeComplaint != null && c.TypeComplaint.Contains(term)))
+                .ToListAsync();
+            return View("Index", result);
+        }
+
         // GET: ClsComplaints/Details/5
         public async Task<IActionResult> Details(int? id)
         {
@@ -47,13 +63,11 @@ namespace WebApplication19.Controllers
         // GET: ClsComplaints/Create
         public IActionResult Create()
         {
-            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Id");
+            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Name");
             return View();
         }
 
         // POST: ClsComplaints/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Id,DateComplaint,TitleComplaint,DetlisComplaint,TypeComplaint,StiteComplaint,ImageUrl,ClsStudentId")] ClsComplaint clsComplaint)
@@ -64,7 +78,7 @@ namespace WebApplication19.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
-            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Id", clsComplaint.ClsStudentId);
+            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Name", clsComplaint.ClsStudentId);
             return View(clsComplaint);
         }
 
@@ -81,13 +95,11 @@ namespace WebApplication19.Controllers
             {
                 return NotFound();
             }
-            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Id", clsComplaint.ClsStudentId);
+            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Name", clsComplaint.ClsStudentId);
             return View(clsComplaint);
         }
 
         // POST: ClsComplaints/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,DateComplaint,TitleComplaint,DetlisComplaint,TypeComplaint,StiteComplaint,ImageUrl,ClsStudentId")] ClsComplaint clsComplaint)
@@ -117,7 +129,7 @@ namespace WebApplication19.Controllers
                 }
                 return RedirectToAction(nameof(Index));
             }
-            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Id", clsComplaint.ClsStudentId);
+            ViewData["ClsStudentId"] = new SelectList(_context.clsStudents, "Id", "Name", clsComplaint.ClsStudentId);
             return View(clsComplaint);
         }
 

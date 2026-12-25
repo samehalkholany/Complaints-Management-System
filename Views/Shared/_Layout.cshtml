@@ -34,15 +34,30 @@
                     <a class="nav-link" href="~/ClsComplaints">الشكاوي</a>
                 </li>
             </ul>
-            <form class="form-inline my-2 my-lg-0" asp-action="Search" asp-controller="ClsComplaints">
-                <input class="form-control mr-sm-2" name="term" type="search" placeholder="Search" aria-label="Search">
-                <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+            <form class="form-inline my-2 my-lg-0" onsubmit="return false;">
+                <input id="globalSearchInput" class="form-control mr-sm-2" name="term" type="search" placeholder="ابحث بأي شيء..." aria-label="Search">
+                <button class="btn btn-outline-success my-2 my-sm-0" type="button" onclick="filterCurrentTable()">Search</button>
             </form>
         </div>
     </nav>
     <div class="container">
         @RenderBody()
     </div>
+
+    <script>
+        function filterCurrentTable() {
+            var input = document.getElementById("globalSearchInput");
+            var filter = input.value.toLowerCase().trim();
+            var rows = document.querySelectorAll("table tbody tr");
+
+            rows.forEach(function (row) {
+                var text = row.textContent.toLowerCase();
+                row.style.display = text.includes(filter) ? "" : "none";
+            });
+        }
+
+        document.getElementById("globalSearchInput").addEventListener("keyup", filterCurrentTable);
+    </script>
 
     @RenderSection("Scripts", required:false)
 </body>
